@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barbara & Meava</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 24px;
+  min-width: 300px;
+  font-family: Georgia, serif;
+  color: #66566b;
+  background: linear-gradient(145deg,#fff8f1,#f2eafa);
+  text-align: center;
+}
+h1 { font-size: 27px; margin-bottom: 5px; }
+.subtitle { color: #a18ca5; font-size: 13px; }
+.characters {
+  display: flex;
+  justify-content: center;
+  align-items: end;
+  gap: 15px;
+  margin: 28px auto 18px;
+}
+.character {
+  width: 44%;
+  min-height: 155px;
+  padding: 15px 8px;
+  border-radius: 22px;
+  background: #ffffffb8;
+  box-shadow: 0 5px 18px #a78eaa20;
+}
+figure { font-size: 66px; margin: 5px 0; }
+.name { font-weight: bold; font-size: 17px; }
+.dialogue {
+  background: white;
+  border-radius: 18px;
+  padding: 16px;
+  margin: 18px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+button {
+  border: 0;
+  border-radius: 18px;
+  padding: 11px 15px;
+  margin: 5px;
+  background: #e9d9ee;
+  color: #66566b;
+  cursor: pointer;
+  font-family: inherit;
+}
+button:hover { background: #ddc9e6; }
+.footer { font-size: 12px; color: #aa96a9; margin-top: 20px; }
+</style>
+</head>
+<body>
+<h1>Barbara & Meava 🌷</h1>
+<div class="subtitle">Your little everyday companions</div>
+
+<div class="characters">
+  <div class="character">
+    <figure>🌸</figure>
+    <div class="name">Barbara</div>
+  </div>
+  <div class="character">
+    <figure>🌼</figure>
+    <div class="name">Meava</div>
+  </div>
+</div>
+
+<div class="dialogue" id="dialogue">
+  Hello! We're happy to see you today. ♡
+</div>
+
+<div>
+  <button onclick="say('Barbara', 'Have you had some water today? 🌸')">Barbara</button>
+  <button onclick="say('Meava', 'Take a little break! You deserve it. 🌼')">Meava</button>
+</div>
+
+<div>
+  <button onclick="say('Reminder', 'Time to drink some water! 💧')">Drink water</button>
+  <button onclick="say('Reminder', 'Stand up and stretch a little! 🌷')">Stretch</button>
+  <button onclick="say('Reminder', 'Rest your eyes for a moment. ♡')">Rest</button>
+</div>
+
+<div class="footer">Made with love for Barbara & Meava</div>
+
+<script>
+function say(name, message) {
+  document.getElementById('dialogue').textContent =
+    name + ': ' + message;
+}
+</script>
+</body>
+</html>
